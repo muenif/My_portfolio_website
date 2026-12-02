@@ -6,10 +6,11 @@ The official academic portfolio website for Dr. Faith Mueni Musyoka — Senior L
 
 ## Tech Stack
 
-- **Framework:** [Next.js](https://nextjs.org) (App Router)
+- **Framework:** [Next.js](https://nextjs.org) 16 (App Router, Turbopack, React Compiler enabled)
 - **Styling:** Tailwind CSS (utility classes) + inline styles for custom brand colors
 - **Icons:** [lucide-react](https://lucide.dev)
-- **Fonts:** `Lora` (body/serif) and `Playfair Display` (headings)
+- **Fonts:** `Lora` (body) and `Playfair Display` (headings), self-hosted with `next/font/google` (set up in `src/app/layout.js`; use `var(--font-lora)` / `var(--font-playfair)` or the `font-lora` / `font-playfair` classes)
+- **Security headers:** set in `next.config.mjs`
 - **Form handling:** [Formspree](https://formspree.io) (no backend required)
 - **Hosting:** [Vercel](https://vercel.com)
 

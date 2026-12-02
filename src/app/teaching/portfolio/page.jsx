@@ -16,7 +16,7 @@ export default function TeachingPortfolioPage() {
         {/* Heading */}
         <h1
           className="text-2xl font-bold uppercase tracking-wide mb-2"
-          style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
         >
           Teaching Portfolio
         </h1>
@@ -25,19 +25,19 @@ export default function TeachingPortfolioPage() {
 <div className="mb-8">
   <p
     className="text-sm leading-relaxed mb-3"
-    style={{ fontFamily: "'Playfair Display', serif", color: '#1b2a38' }}
+    style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
   >
     {teachingPhilosophy.belief}
   </p>
   <p
     className="text-sm leading-relaxed mb-3"
-    style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+    style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
   >
     {teachingPhilosophy.approach}
   </p>
   <p
     className="text-sm"
-    style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+    style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
   >
     {teachingPhilosophy.closing}
   </p>
@@ -46,7 +46,7 @@ export default function TeachingPortfolioPage() {
         {/* Teaching Areas */}
         <h3
           className="text-xl font-medium mb-5"
-          style={{ fontFamily: "'Playfair Display', serif", color: '#1b2a38' }}
+          style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
         >
           Teaching Areas
         </h3>
@@ -65,7 +65,7 @@ export default function TeachingPortfolioPage() {
               </div>
               <p
                 className="text-sm leading-snug mt-1"
-                style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
               >
                 {area}
               </p>

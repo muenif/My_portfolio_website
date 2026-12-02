@@ -27,7 +27,7 @@ export default function Breadcrumbs({ items, path }) {
       <nav aria-label="Breadcrumb">
         <ol
           className="flex flex-wrap items-center text-sm"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
         >
           {trail.map((item, index) => {
             const isLast = index === trail.length - 1;

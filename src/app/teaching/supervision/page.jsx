@@ -15,27 +15,27 @@ export default function SupervisionPage() {
 
         <h1
           className="text-2xl font-bold uppercase tracking-wide mb-2"
-          style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
         >
           Postgraduate Supervision
         </h1>
 
         <p
           className="text-sm leading-relaxed mb-2 max-w-3xl"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
         >
           {supervisionIntro.description}
         </p>
         <p
           className="text-sm leading-relaxed mb-8 max-w-3xl"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
         >
           {supervisionIntro.closing}
         </p>
 
         <h3
           className="text-xl font-medium mb-5"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
         >
           My Supervision Philosophy
         </h3>
@@ -55,13 +55,13 @@ export default function SupervisionPage() {
               </div>
               <h4
                 className="text-sm font-semibold mb-2"
-                style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+                style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
               >
                 {item.title}
               </h4>
               <p
                 className="text-xs leading-relaxed"
-                style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+                style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
               >
                 {item.description}
               </p>

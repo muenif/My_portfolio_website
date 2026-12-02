@@ -15,14 +15,14 @@ export default function SectionIndex({ title, path, intro, links, columns = 3 })
       <div className="max-w-6xl mx-auto px-6 pb-12">
         <h1
           className={`text-2xl font-bold uppercase tracking-wide ${intro ? 'mb-2' : 'mb-8'}`}
-          style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
         >
           {title}
         </h1>
         {intro && (
           <p
             className="text-sm leading-relaxed mb-8 max-w-3xl"
-            style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+            style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
           >
             {intro}
           </p>
@@ -40,13 +40,13 @@ export default function SectionIndex({ title, path, intro, links, columns = 3 })
                 <Icon size={20} style={{ color: '#2a9d8f' }} className="mb-3" aria-hidden="true" />
                 <h2
                   className="text-sm font-semibold mb-1"
-                  style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                  style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
                 >
                   {item.title}
                 </h2>
                 <p
                   className="text-xs leading-relaxed"
-                  style={{ fontFamily: "'Lora', serif", color: '#1b2a38AA' }}
+                  style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38AA' }}
                 >
                   {item.description}
                 </p>

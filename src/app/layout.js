@@ -1,3 +1,4 @@
+import { Lora, Playfair_Display } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -52,9 +53,24 @@ export const metadata = {
   },
 };
 
+// Self-hosted at build time by next/font: no request to Google from visitors' browsers,
+// no render-blocking stylesheet, and size-adjusted fallbacks to avoid layout shift.
+// Both are variable fonts, so every weight the site uses comes from one file each.
+const lora = Lora({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--next-font-lora',
+});
+
+const playfair = Playfair_Display({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--next-font-playfair',
+});
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${lora.variable} ${playfair.variable}`}>
       <body className="min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-1">{children}</main>
