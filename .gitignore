@@ -33,3 +33,13 @@ pnpm-debug.log*
 # OS
 .DS_Store
 Thumbs.db
+# Merged from the old src/app/.gitignore
+/.pnp
+.pnp.js
+/dist
+yarn-error.log*
+*.swp
+*.swo
+*.tsbuildinfo
+next-env.d.ts
+.cache/

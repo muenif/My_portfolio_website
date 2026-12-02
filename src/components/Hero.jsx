@@ -66,6 +66,8 @@ export default function Hero() {
               </p>
 
               <button
+                type="button"
+                aria-expanded={expanded}
                 onClick={() => setExpanded(!expanded)}
                 className="mt-3 text-[#2a9d8f] font-medium hover:underline"
               >
@@ -81,7 +83,7 @@ export default function Hero() {
                   style={
                     btn.variant === 'filled'
                       ? {
-                          backgroundColor: '#2a9d8f',
+                          backgroundColor: '#1a7266',
                           color: '#ffffff',
                           fontFamily: 'var(--font-lora)',
                           fontSize: '14px',

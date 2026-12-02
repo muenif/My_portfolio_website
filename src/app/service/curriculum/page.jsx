@@ -27,10 +27,10 @@ export default function CurriculumPage() {
           {curriculumIntro.closing}
         </p>
 
-        <h3 className="text-xl font-medium mb-5"
+        <h2 className="text-xl font-medium mb-5"
           style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           My Curriculum Philosophy
-        </h3>
+        </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {curriculumPhilosophy.map((item) => (
@@ -40,10 +40,10 @@ export default function CurriculumPage() {
                 <BookOpen size={17} style={{ color: '#2a9d8f' }} />
               </div>
               <div className="w-8 h-1 rounded mb-3" style={{ backgroundColor: '#2a9d8f' }} />
-              <h4 className="text-sm font-semibold mb-2"
+              <h3 className="text-sm font-semibold mb-2"
                 style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                 {item.title}
-              </h4>
+              </h3>
               <p className="text-xs leading-relaxed"
                 style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                 {item.description}

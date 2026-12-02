@@ -272,18 +272,16 @@ export default function ContactContent() {
           {/* Contact Info Sidebar */}
           <div className="lg:w-72 flex-shrink-0">
             <div className="rounded-lg p-5 sticky top-20" style={{ backgroundColor: '#ffffff' }}>
-              <h4
+              <h2
                 className="text-sm font-semibold mb-4"
                 style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
               >
                 Get in Touch
-              </h4>
+              </h2>
 
               <div className="space-y-4 mb-5">
-                </div>
-
                 <div className="flex items-start gap-3">
-                  <Mail size={16} style={{ color: '#2a9d8f' }} className="flex-shrink-0 mt-0.5" />
+                  <Mail size={16} style={{ color: '#2a9d8f' }} className="flex-shrink-0 mt-0.5" aria-hidden="true" />
                   <p className="text-xs" style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     P.O. Box 450–90200, Kitui, Kenya
                   </p>
@@ -297,13 +295,15 @@ export default function ContactContent() {
                 className="flex items-center justify-center gap-2 text-center text-xs py-2 rounded w-full hover:opacity-90"
                 style={{ backgroundColor: '#12355B', color: '#ffffff', fontFamily: 'var(--font-lora)' }}
               >
-                <ExternalLink size={14} />
+                <ExternalLink size={14} aria-hidden="true" />
                 Connect on LinkedIn
+                <span className="sr-only">(opens in a new tab)</span>
               </a>
             </div>
           </div>
 
         </div>
+      </div>
     </>
   );
 }
