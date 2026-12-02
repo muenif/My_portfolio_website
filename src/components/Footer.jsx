@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { PROFILE_LINKS } from '@/lib/site';
 
 const footerLinks = {
   Explore: [
@@ -14,6 +14,7 @@ const footerLinks = {
     { label: 'About', href: '/about' },
     { label: 'Research', href: '/research' },
     { label: 'Teaching', href: '/teaching' },
+    { label: 'Service', href: '/service' },
     { label: 'Contact', href: '/contact' },
   ],
 };
@@ -32,7 +33,7 @@ export default function Footer() {
           </p>
           <div className="flex gap-3">
             <a
-              href="https://www.linkedin.com/in/dr-faith-m-4ab5b133/"
+              href={PROFILE_LINKS.linkedin}
               target="_blank"
               rel="noopener noreferrer"
               className="text-white/50 hover:text-accent transition-colors"

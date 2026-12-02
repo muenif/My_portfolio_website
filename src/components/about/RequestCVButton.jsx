@@ -1,6 +1,5 @@
 'use client';
 
-import { useEffect, useState } from 'react';
 import { Mail } from 'lucide-react';
 
 const TO = 'faithmueni24@gmail.com';
@@ -16,16 +15,10 @@ const MAILTO_URL = `mailto:${TO}?subject=${encodeURIComponent(SUBJECT)}&body=${e
 )}`;
 
 export default function RequestCVButton() {
-  const [isMobile, setIsMobile] = useState(false);
-
-  useEffect(() => {
-    setIsMobile(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent));
-  }, []);
-
   const handleClick = (e) => {
     // On mobile, let the browser handle the mailto: link natively —
     // this is what reliably opens the native mail app pre-composed.
-    if (isMobile) return;
+    if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) return;
 
     // On desktop, override the default mailto and open Gmail web compose instead.
     e.preventDefault();

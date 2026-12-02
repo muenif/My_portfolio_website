@@ -1,36 +1,25 @@
-import Link from 'next/link';
 import { teachingPhilosophy, teachingAreas } from '@/data/teachingData';
 import { BookOpen } from 'lucide-react';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import { pageMetadata } from '@/lib/site';
 
-export const metadata = {
-  title: 'Dr. Faith Mueni | Teaching Portfolio',
-  description: 'Teaching philosophy, areas, and approach of Dr. Faith Mueni.',
-};
+export const metadata = pageMetadata('/teaching/portfolio');
 
 export default function TeachingPortfolioPage() {
   return (
     <div style={{ backgroundColor: '#E8F3EA' }} className="min-h-screen">
 
-      {/* Breadcrumb */}
-      <div className="max-w-6xl mx-auto px-6 py-3">
-        <p className="text-sm" style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
-          <Link href="/" style={{ color: '#1b2a38' }} className="hover:underline">Home</Link>
-          <span className="mx-1">/</span>
-          <Link href="/teaching" style={{ color: '#1b2a38' }} className="hover:underline">Teaching</Link>
-          <span className="mx-1">/</span>
-          <span>Teaching Portfolio</span>
-        </p>
-      </div>
+      <Breadcrumbs path="/teaching/portfolio" items={[{ label: 'Teaching', href: '/teaching' }, { label: 'Teaching Portfolio' }]} />
 
       <div className="max-w-6xl mx-auto px-6 pb-12">
 
         {/* Heading */}
-        <h2
+        <h1
           className="text-2xl font-bold uppercase tracking-wide mb-2"
           style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
         >
           Teaching Portfolio
-        </h2>
+        </h1>
 
         {/* Philosophy Block */}
 <div className="mb-8">

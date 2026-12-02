@@ -1,33 +1,22 @@
-import Link from 'next/link';
 import { professionalIntro, professionalContributions } from '@/data/serviceData';
 import { Star } from 'lucide-react';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import { pageMetadata } from '@/lib/site';
 
-export const metadata = {
-  title: 'Dr. Faith Mueni | Professional Service',
-  description: 'Professional service contributions of Dr. Faith Mueni.',
-};
+export const metadata = pageMetadata('/service/professional');
 
 export default function ProfessionalServicePage() {
   return (
     <div style={{ backgroundColor: '#E8F3EA' }} className="min-h-screen">
 
-      {/* Breadcrumb */}
-      <div className="max-w-6xl mx-auto px-6 py-3">
-        <p className="text-sm" style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
-          <Link href="/" style={{ color: '#1b2a38' }} className="hover:underline">Home</Link>
-          <span className="mx-1">/</span>
-          <Link href="/service" style={{ color: '#1b2a38' }} className="hover:underline">Service</Link>
-          <span className="mx-1">/</span>
-          <span>Professional Service</span>
-        </p>
-      </div>
+      <Breadcrumbs path="/service/professional" items={[{ label: 'Service', href: '/service' }, { label: 'Professional Service' }]} />
 
       <div className="max-w-6xl mx-auto px-6 pb-12">
 
-        <h2 className="text-2xl font-bold uppercase tracking-wide mb-2"
+        <h1 className="text-2xl font-bold uppercase tracking-wide mb-2"
           style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
           Professional Service
-        </h2>
+        </h1>
 
         <p className="text-sm leading-relaxed mb-2 max-w-3xl"
           style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>

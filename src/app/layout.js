@@ -1,15 +1,20 @@
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import JsonLd from '@/components/JsonLd';
+import { SITE_URL, SITE_NAME, SITE_DESCRIPTION, LOCALE } from '@/lib/site';
+import { siteGraph } from '@/lib/structuredData';
 
+// Site-wide defaults. Each page supplies its own title, description, canonical URL,
+// and Open Graph/Twitter fields via pageMetadata() in src/lib/site.js.
+// The share image comes from app/opengraph-image.js and the icons from app/icon.js / app/apple-icon.js.
 export const metadata = {
-  metadataBase: new URL('https://www.drfaithmueni.com'),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Dr. Faith Mueni Musyoka | Senior Lecturer & Researcher',
-    template: '%s | Dr. Faith Mueni Musyoka',
+    default: SITE_NAME,
+    template: `%s | ${SITE_NAME}`,
   },
-  description:
-    'Official academic portfolio of Dr. Faith Mueni Musyoka — Senior Lecturer in Computing & Information Technology, researcher in AI, Health Informatics, and Data Governance at University of Embu, Kenya.',
+  description: SITE_DESCRIPTION,
   keywords: [
     'Dr Faith Mueni',
     'Faith Mueni Musyoka',
@@ -24,34 +29,18 @@ export const metadata = {
     'Academic Portfolio Kenya',
     'Computing Information Technology',
   ],
-  authors: [{ name: 'Dr. Faith Mueni Musyoka' }],
-  creator: 'Dr. Faith Mueni Musyoka',
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
   verification: {
-    google: 'MUFZ1dDqQe9F305_sQOOIYpmmf9gIk07d_DutYlEKTg',  
+    google: 'MUFZ1dDqQe9F305_sQOOIYpmmf9gIk07d_DutYlEKTg',
   },
   openGraph: {
     type: 'website',
-    locale: 'en_KE',
-    url: 'https://www.drfaithmueni.com',
-    siteName: 'Dr. Faith Mueni Musyoka',
-    title: 'Dr. Faith Mueni Musyoka | Senior Lecturer & Researcher',
-    description:
-      'Explore the research, publications, grants, and academic contributions of Dr. Faith Mueni Musyoka — Senior Lecturer at University of Embu, Kenya.',
-    images: [
-      {
-        url: '/images/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Dr. Faith Mueni Musyoka — Senior Lecturer & Researcher',
-      },
-    ],
+    locale: LOCALE,
+    siteName: SITE_NAME,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dr. Faith Mueni Musyoka | Senior Lecturer & Researcher',
-    description:
-      'Explore the research, publications, grants, and academic contributions of Dr. Faith Mueni Musyoka.',
-    images: ['/images/og-image.jpg'],
   },
   robots: {
     index: true,
@@ -70,6 +59,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <JsonLd data={siteGraph} />
       </body>
     </html>
   );

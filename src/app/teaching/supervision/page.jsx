@@ -1,35 +1,24 @@
-import Link from 'next/link';
 import { supervisionIntro, supervisionPhilosophy } from '@/data/teachingData';
 import { GraduationCap } from 'lucide-react';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import { pageMetadata } from '@/lib/site';
 
-export const metadata = {
-  title: 'Dr. Faith Mueni | Postgraduate Supervision',
-  description: 'Postgraduate supervision philosophy and approach of Dr. Faith Mueni.',
-};
+export const metadata = pageMetadata('/teaching/supervision');
 
 export default function SupervisionPage() {
   return (
     <div style={{ backgroundColor: '#E8F3EA' }} className="min-h-screen">
 
-      {/* Breadcrumb */}
-      <div className="max-w-6xl mx-auto px-6 py-3">
-        <p className="text-sm" style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
-          <Link href="/" style={{ color: '#1b2a38' }} className="hover:underline">Home</Link>
-          <span className="mx-1">/</span>
-          <Link href="/teaching" style={{ color: '#1b2a38' }} className="hover:underline">Teaching</Link>
-          <span className="mx-1">/</span>
-          <span>Postgraduate Supervision</span>
-        </p>
-      </div>
+      <Breadcrumbs path="/teaching/supervision" items={[{ label: 'Teaching', href: '/teaching' }, { label: 'Postgraduate Supervision' }]} />
 
       <div className="max-w-6xl mx-auto px-6 pb-12">
 
-        <h2
+        <h1
           className="text-2xl font-bold uppercase tracking-wide mb-2"
           style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
         >
           Postgraduate Supervision
-        </h2>
+        </h1>
 
         <p
           className="text-sm leading-relaxed mb-2 max-w-3xl"

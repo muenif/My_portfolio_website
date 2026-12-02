@@ -55,7 +55,7 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
         {/* Logo */}
         <Link href="/" className="font-playfair text-[#1b2a38] text-xl font-semibold tracking-wide">
-          Dr.Faith Mueni Musyoka
+          Dr. Faith Mueni Musyoka
         </Link>
 
         {/* Desktop Links */}

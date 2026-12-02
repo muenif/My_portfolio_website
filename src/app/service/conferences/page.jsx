@@ -1,33 +1,22 @@
-import Link from 'next/link';
 import { conferencesIntro, conferenceEngagements } from '@/data/serviceData';
 import { Mic2 } from 'lucide-react';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import { pageMetadata } from '@/lib/site';
 
-export const metadata = {
-  title: 'Dr. Faith Mueni | Conferences & Talks',
-  description: 'Conference participations and talks by Dr. Faith Mueni.',
-};
+export const metadata = pageMetadata('/service/conferences');
 
 export default function ConferencesPage() {
   return (
     <div style={{ backgroundColor: '#E8F3EA' }} className="min-h-screen">
 
-      {/* Breadcrumb */}
-      <div className="max-w-6xl mx-auto px-6 py-3">
-        <p className="text-sm" style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
-          <Link href="/" style={{ color: '#1b2a38' }} className="hover:underline">Home</Link>
-          <span className="mx-1">/</span>
-          <Link href="/service" style={{ color: '#1b2a38' }} className="hover:underline">Service</Link>
-          <span className="mx-1">/</span>
-          <span>Conferences & Talks</span>
-        </p>
-      </div>
+      <Breadcrumbs path="/service/conferences" items={[{ label: 'Service', href: '/service' }, { label: 'Conferences & Talks' }]} />
 
       <div className="max-w-6xl mx-auto px-6 pb-12">
 
-        <h2 className="text-2xl font-bold uppercase tracking-wide mb-2"
+        <h1 className="text-2xl font-bold uppercase tracking-wide mb-2"
           style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
           Conferences & Talks
-        </h2>
+        </h1>
 
         <p className="text-sm leading-relaxed mb-2 max-w-3xl"
           style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>

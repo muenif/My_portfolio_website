@@ -1,29 +1,19 @@
-import Link from 'next/link';
 import { researchInterests, currentResearchThemes } from '@/data/researchData';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import { pageMetadata } from '@/lib/site';
 
-export const metadata = {
-  title: 'Dr. Faith Mueni | Research Profile',
-  description: 'Research interests and current research themes of Dr. Faith Mueni.',
-};
+export const metadata = pageMetadata('/research/profile');
 
 export default function ResearchProfilePage() {
   return (
     <div style={{ backgroundColor: '#E8F3EA' }} className="min-h-screen">
-      <div className="max-w-6xl mx-auto px-6 py-3">
-        <p className="text-sm" style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
-          <Link href="/" style={{ color: '#1b2a38' }} className="hover:underline">Home</Link>
-          <span className="mx-1">/</span>
-          <Link href="/research" style={{ color: '#1b2a38' }} className="hover:underline">Research</Link>
-          <span className="mx-1">/</span>
-          <span>Research Profile</span>
-        </p>
-      </div>
+      <Breadcrumbs path="/research/profile" items={[{ label: 'Research', href: '/research' }, { label: 'Research Profile' }]} />
       <div className="max-w-6xl mx-auto px-6 pb-12">
 
-        <h2 className="text-2xl font-bold uppercase tracking-wide mb-2"
+        <h1 className="text-2xl font-bold uppercase tracking-wide mb-2"
           style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
           Research Profile
-        </h2>
+        </h1>
         <p className="text-sm leading-relaxed mb-8 max-w-2xl"
           style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
           My research explores how digital technologies can be responsibly designed and applied

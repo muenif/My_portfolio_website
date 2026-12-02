@@ -53,6 +53,16 @@ This project requires one environment variable for the contact form to work.
 - If deployed without this variable set, the contact form shows an error toast instead of failing silently.
 
 
+## SEO
+
+SEO settings live in one place, `src/lib/site.js`:
+
+- **Adding a page:** add an entry (`path`, `title`, `description`) to the `pages` list, then use `export const metadata = pageMetadata('/your-path')` in the page and `<Breadcrumbs path="/your-path" items={[...]} />` for the breadcrumb trail. The sitemap, canonical URL, and social-share tags are generated from that entry, and the build fails if a page using `Breadcrumbs` has no entry.
+- **Structured data:** `src/lib/structuredData.js` describes Dr. Mueni as a schema.org `Person` (job, university, education, research areas, ORCID/Google Scholar/LinkedIn). Update it when those details change.
+- **Share image and icons:** generated at build time by `src/app/opengraph-image.js`, `src/app/icon.js`, and `src/app/apple-icon.js` using the fonts in `src/assets/fonts/`. `src/app/favicon.ico` is a static copy of the icon.
+
+After deploying, you can check pages with Google's [Rich Results Test](https://search.google.com/test/rich-results) and resubmit `https://www.drfaithmueni.com/sitemap.xml` in Google Search Console.
+
 ## Deployment
 
 The site is deployed on [Vercel](https://vercel.com) at [drfaithmueni.com](https://drfaithmueni.com) (Vercel preview URL: `dr-faith-portfolio-bxe6.vercel.app`).

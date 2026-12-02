@@ -1,14 +1,14 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import JourneySection from '@/components/about/JourneySection';
 import RequestCVButton from '@/components/about/RequestCVButton';
 import { GraduationCap, Users, Lightbulb } from 'lucide-react';
 import { inspirations, journeyParagraphs, education, stats, expertiseTags, quote } from '@/data/aboutData';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import JsonLd from '@/components/JsonLd';
+import { pageMetadata } from '@/lib/site';
+import { profilePage } from '@/lib/structuredData';
 
-export const metadata = {
-  title: 'Dr. Faith Mueni | About',
-  description: 'Learn about Dr. Faith Mueni — her journey, inspirations, and academic mission.',
-};
+export const metadata = pageMetadata('/about');
 
 const iconMap = {
   mentorship: Users,
@@ -20,25 +20,19 @@ export default function AboutPage() {
   return (
     <div style={{ backgroundColor: '#E8F3EA' }} className="min-h-screen">
 
-      {/* Breadcrumb */}
-      <div className="max-w-6xl mx-auto px-6 py-3">
-        <p className="text-sm" style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
-          <Link href="/" className="hover:underline" style={{ color: '#1b2a38' }}>Home</Link>
-          <span className="mx-1">/</span>
-          <span>About</span>
-        </p>
-      </div>
+      <Breadcrumbs path="/about" items={[{ label: 'About' }]} />
+      <JsonLd data={profilePage('/about')} />
 
       <div className="max-w-6xl mx-auto px-6 pb-12">
 
         {/* Heading + CV Button */}
         <div className="flex items-center justify-between mb-5">
-          <h2
+          <h1
             className="text-2xl font-bold uppercase tracking-wide text-center md:text-left"
             style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
           >
             About Me
-          </h2>
+          </h1>
           <RequestCVButton />
         </div>
 
@@ -50,7 +44,7 @@ export default function AboutPage() {
             <div className="w-full md:w-[260px] overflow-hidden rounded-sm">
               <Image
                 src="/images/profile.jpg"
-                alt="Dr. Faith Mueni"
+                alt="Portrait of Dr. Faith Mueni Musyoka"
                 width={260}
                 height={340}
                 className="object-cover object-top w-full h-[360px] md:h-auto"
