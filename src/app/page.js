@@ -1,11 +1,8 @@
 import Hero from '@/components/Hero';
 import ExploreSection from '@/components/ExploreSection';
+import { pageMetadata } from '@/lib/site';
 
-export const metadata = {
-  title: 'Dr. Faith Mueni | Home',
-  description:
-    'Welcome to the official academic portfolio of Dr. Faith Mueni — researcher, educator, and scholar.',
-};
+export const metadata = pageMetadata('/');
 
 export default function HomePage() {
   return (
