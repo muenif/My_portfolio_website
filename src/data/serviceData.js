@@ -54,6 +54,7 @@ export const conferencesIntro = {
 };
 
 export const conferenceEngagements = [
+  { id: 6, title: 'Global Research Council (GRC) Sub-Saharan Africa Regional Meeting, Luanda, Angola (23–26 Nov 2026)', description: 'Invited delegate, nominated by the National Research Fund (NRF), Kenya. Assigned the Session Synthesis for Session 2, "Understanding Curiosity-Driven Research".' },
   { id: 1, title: 'Research Presentations', description: 'Presenting original research findings at national and international academic conferences.' },
   { id: 2, title: 'Conference Moderation', description: 'Serving as session chair and moderator at scholarly conferences and symposia.' },
   { id: 3, title: 'Technical Workshops', description: 'Facilitating hands-on workshops on emerging technologies, research methods, and digital skills.' },
