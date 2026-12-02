@@ -1,6 +1,7 @@
-import { supervisionIntro, supervisionPhilosophy } from '@/data/teachingData';
+import { supervisionIntro, supervisionPhilosophy, completedSupervision, ongoingSupervision } from '@/data/teachingData';
 import { GraduationCap } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import RecordList, { RecordSectionHeading } from '@/components/RecordList';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata('/teaching/supervision');
@@ -68,6 +69,26 @@ export default function SupervisionPage() {
             </div>
           ))}
         </div>
+
+
+        <RecordSectionHeading>Completed Supervision ({completedSupervision.length})</RecordSectionHeading>
+        <RecordList
+          items={completedSupervision.map((s) => ({
+            key: s.student,
+            period: s.year,
+            title: s.thesis,
+            subtitle: `${s.student} · ${s.degree}, ${s.institution}`,
+          }))}
+        />
+
+        <RecordSectionHeading>Ongoing Supervision ({ongoingSupervision.length})</RecordSectionHeading>
+        <RecordList
+          items={ongoingSupervision.map((s) => ({
+            key: s.student,
+            title: s.thesis,
+            subtitle: `${s.student} · ${s.degree}, ${s.institution}`,
+          }))}
+        />
 
       </div>
     </div>

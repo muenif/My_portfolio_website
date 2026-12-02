@@ -1,6 +1,7 @@
-import { curriculumIntro, curriculumPhilosophy } from '@/data/serviceData';
+import { curriculumIntro, curriculumPhilosophy, curriculumProjects } from '@/data/serviceData';
 import { BookOpen } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import RecordList, { RecordSectionHeading } from '@/components/RecordList';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata('/service/curriculum');
@@ -51,6 +52,10 @@ export default function CurriculumPage() {
             </div>
           ))}
         </div>
+
+
+        <RecordSectionHeading>Curriculum Development & Review</RecordSectionHeading>
+        <RecordList items={curriculumProjects.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
 
       </div>
     </div>

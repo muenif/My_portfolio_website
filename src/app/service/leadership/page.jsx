@@ -1,6 +1,7 @@
-import { leadershipIntro, leadershipAreas } from '@/data/serviceData';
+import { leadershipIntro, leadershipAreas, leadershipRoles, committeeRoles } from '@/data/serviceData';
 import { Shield } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import RecordList, { RecordSectionHeading } from '@/components/RecordList';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata('/service/leadership');
@@ -50,6 +51,13 @@ export default function LeadershipPage() {
             </div>
           ))}
         </div>
+
+
+        <RecordSectionHeading>Leadership Roles</RecordSectionHeading>
+        <RecordList items={leadershipRoles.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
+
+        <RecordSectionHeading>University Committees & Assignments</RecordSectionHeading>
+        <RecordList columns={2} items={committeeRoles.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
 
       </div>
     </div>

@@ -7,7 +7,7 @@ const footerLinks = {
     { label: 'Publications', href: '/research/publications' },
     { label: 'Grants & Projects', href: '/research/grants' },
     { label: 'Teaching Portfolio', href: '/teaching/portfolio' },
-    { label: 'Conference & Talks', href: '/service/conferences' },
+    { label: 'Conferences & Talks', href: '/service/conferences' },
   ],
   Navigate: [
     { label: 'Home', href: '/' },

@@ -1,6 +1,7 @@
-import { trainingIntro, trainingAreas } from '@/data/serviceData';
+import { trainingIntro, trainingAreas, certifications } from '@/data/serviceData';
 import { Award } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import RecordList, { RecordSectionHeading } from '@/components/RecordList';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata('/service/training');
@@ -54,6 +55,10 @@ export default function TrainingPage() {
             </div>
           ))}
         </div>
+
+
+        <RecordSectionHeading>Certifications & Professional Training</RecordSectionHeading>
+        <RecordList items={certifications.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
 
       </div>
     </div>
