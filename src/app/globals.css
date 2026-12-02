@@ -1,10 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lora:wght@400;500;600&display=swap');
-
 @import "tailwindcss";
 
-@theme {
-  --font-playfair: 'Playfair Display', serif;
-  --font-lora: 'Lora', serif;
+/* Fonts are self-hosted by next/font (see src/app/layout.js), which sets
+   --next-font-lora and --next-font-playfair on <html>. `static` makes Tailwind
+   always emit these variables, because inline styles use var(--font-lora) too. */
+@theme static {
+  --font-playfair: var(--next-font-playfair), Georgia, serif;
+  --font-lora: var(--next-font-lora), Georgia, serif;
 
   --color-primary: #1b2a38;
   --color-accent: #2a9d8f;

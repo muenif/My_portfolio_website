@@ -13,18 +13,18 @@ export default function GrantsPage() {
       <div className="max-w-6xl mx-auto px-6 pb-12">
 
         <h1 className="text-2xl font-bold uppercase tracking-wide mb-2"
-          style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
           Grants won & Projects
         </h1>
         <p className="text-sm leading-relaxed mb-8 max-w-2xl"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           My research activities are supported through competitive grants and collaborative
           initiatives aimed at advancing innovation, education, and societal impact.
         </p>
 
         {/* ── RESEARCH GRANTS ── */}
         <h3 className="text-xl font-medium mb-5"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           Research Grants Won
         </h3>
 
@@ -38,25 +38,25 @@ export default function GrantsPage() {
                 </div>
                 <div className="flex-1">
                   <h4 className="text-sm font-semibold mb-1"
-                    style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+                    style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     {grant.title}
                   </h4>
                   <div className="flex flex-wrap gap-2 mb-2">
                     <span className="text-xs px-2 py-0.5 rounded-full"
-                      style={{ backgroundColor: '#E8F3EA', color: '#2a9d8f', fontFamily: "'Lora', serif" }}>
+                      style={{ backgroundColor: '#E8F3EA', color: '#2a9d8f', fontFamily: 'var(--font-lora)' }}>
                       {grant.funder}
                     </span>
                     <span className="text-xs px-2 py-0.5 rounded-full"
-                      style={{ backgroundColor: '#12355B11', color: '#12355B', fontFamily: "'Lora', serif" }}>
+                      style={{ backgroundColor: '#12355B11', color: '#12355B', fontFamily: 'var(--font-lora)' }}>
                       {grant.year}
                     </span>
                     <span className="text-xs px-2 py-0.5 rounded-full font-semibold"
-                      style={{ backgroundColor: '#2a9d8f11', color: '#2a9d8f', fontFamily: "'Lora', serif" }}>
+                      style={{ backgroundColor: '#2a9d8f11', color: '#2a9d8f', fontFamily: 'var(--font-lora)' }}>
                       {grant.amount}
                     </span>
                   </div>
                   <p className="text-xs leading-relaxed"
-                    style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+                    style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     {grant.description}
                   </p>
                 </div>
@@ -67,7 +67,7 @@ export default function GrantsPage() {
 
         {/* ── ONGOING PROJECTS ── */}
         <h3 className="text-xl font-medium mb-5"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           Ongoing Projects
         </h3>
 
@@ -81,21 +81,21 @@ export default function GrantsPage() {
                 </div>
                 <div className="flex-1">
                   <h4 className="text-sm font-semibold mb-1"
-                    style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+                    style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     {project.title}
                   </h4>
                   <div className="flex flex-wrap gap-2 mb-2">
                     <span className="text-xs px-2 py-0.5 rounded-full"
-                      style={{ backgroundColor: '#E8F3EA', color: '#2a9d8f', fontFamily: "'Lora', serif" }}>
+                      style={{ backgroundColor: '#E8F3EA', color: '#2a9d8f', fontFamily: 'var(--font-lora)' }}>
                       {project.role}
                     </span>
                     <span className="text-xs px-2 py-0.5 rounded-full"
-                      style={{ backgroundColor: '#12355B11', color: '#12355B', fontFamily: "'Lora', serif" }}>
+                      style={{ backgroundColor: '#12355B11', color: '#12355B', fontFamily: 'var(--font-lora)' }}>
                       {project.year}
                     </span>
                   </div>
                   <p className="text-xs leading-relaxed"
-                    style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+                    style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     {project.description}
                   </p>
                 </div>

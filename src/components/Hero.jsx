@@ -33,7 +33,7 @@ export default function Hero() {
             <h1
               className="text-3xl md:text-4xl font-medium leading-snug mb-4"
               style={{
-                fontFamily: "'Playfair Display', serif",
+                fontFamily: 'var(--font-playfair)',
                 color: '#ffffff',
               }}
             >
@@ -44,7 +44,7 @@ export default function Hero() {
             <p
               className="hidden md:block text-base leading-8 max-w-2xl"
               style={{
-                fontFamily: "'Lora', serif",
+                fontFamily: 'var(--font-lora)',
                 color: 'rgba(255,255,255,0.80)',
               }}
             >
@@ -55,7 +55,7 @@ export default function Hero() {
             <div
               className="md:hidden"
               style={{
-                fontFamily: "'Lora', serif",
+                fontFamily: 'var(--font-lora)',
                 color: 'rgba(255,255,255,0.80)',
               }}
             >
@@ -83,7 +83,7 @@ export default function Hero() {
                       ? {
                           backgroundColor: '#2a9d8f',
                           color: '#ffffff',
-                          fontFamily: "'Lora', serif",
+                          fontFamily: 'var(--font-lora)',
                           fontSize: '14px',
                           padding: '10px 24px',
                           borderRadius: '4px',
@@ -93,7 +93,7 @@ export default function Hero() {
                       : {
                           border: '1px solid #ffffff',
                           color: '#ffffff',
-                          fontFamily: "'Lora', serif",
+                          fontFamily: 'var(--font-lora)',
                           fontSize: '14px',
                           padding: '10px 24px',
                           borderRadius: '4px',

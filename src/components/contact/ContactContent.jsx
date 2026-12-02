@@ -83,7 +83,7 @@ export default function ContactContent() {
   }
 
   const inputStyle = {
-    fontFamily: "'Lora', serif",
+    fontFamily: 'var(--font-lora)',
     color: '#1b2a38',
     backgroundColor: '#E8F3EA',
     border: '1px solid #12355B22',
@@ -103,7 +103,7 @@ export default function ContactContent() {
             style={{
               backgroundColor: toast.type === 'success' ? '#12355B' : '#8c1d18',
               color: '#ffffff',
-              fontFamily: "'Lora', serif",
+              fontFamily: 'var(--font-lora)',
             }}
             role={toast.type === 'success' ? 'status' : 'alert'}
           >
@@ -137,13 +137,13 @@ export default function ContactContent() {
 
         <h1
           className="text-2xl font-bold uppercase tracking-wide mb-2"
-          style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
         >
           Contact
         </h1>
         <p
           className="text-sm leading-relaxed mb-8 max-w-2xl"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
         >
           Reach out about research collaboration, postgraduate supervision, speaking
           engagements, or consulting on AI, data governance, and digital innovation. I
@@ -160,7 +160,7 @@ export default function ContactContent() {
                   <label
                     htmlFor="name"
                     className="block text-xs font-semibold mb-1.5"
-                    style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                    style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
                   >
                     Name
                   </label>
@@ -177,7 +177,7 @@ export default function ContactContent() {
                     aria-describedby={errors.name ? 'name-error' : undefined}
                   />
                   {errors.name && (
-                    <p id="name-error" className="text-xs mt-1" style={{ color: '#b3261e', fontFamily: "'Lora', serif" }}>
+                    <p id="name-error" className="text-xs mt-1" style={{ color: '#b3261e', fontFamily: 'var(--font-lora)' }}>
                       {errors.name}
                     </p>
                   )}
@@ -187,7 +187,7 @@ export default function ContactContent() {
                   <label
                     htmlFor="email"
                     className="block text-xs font-semibold mb-1.5"
-                    style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                    style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
                   >
                     Email
                   </label>
@@ -204,7 +204,7 @@ export default function ContactContent() {
                     aria-describedby={errors.email ? 'email-error' : undefined}
                   />
                   {errors.email && (
-                    <p id="email-error" className="text-xs mt-1" style={{ color: '#b3261e', fontFamily: "'Lora', serif" }}>
+                    <p id="email-error" className="text-xs mt-1" style={{ color: '#b3261e', fontFamily: 'var(--font-lora)' }}>
                       {errors.email}
                     </p>
                   )}
@@ -215,7 +215,7 @@ export default function ContactContent() {
                 <label
                   htmlFor="subject"
                   className="block text-xs font-semibold mb-1.5"
-                  style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                  style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
                 >
                   Subject
                 </label>
@@ -235,7 +235,7 @@ export default function ContactContent() {
                 <label
                   htmlFor="message"
                   className="block text-xs font-semibold mb-1.5"
-                  style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                  style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
                 >
                   Message
                 </label>
@@ -252,7 +252,7 @@ export default function ContactContent() {
                   aria-describedby={errors.message ? 'message-error' : undefined}
                 />
                 {errors.message && (
-                  <p id="message-error" className="text-xs mt-1" style={{ color: '#b3261e', fontFamily: "'Lora', serif" }}>
+                  <p id="message-error" className="text-xs mt-1" style={{ color: '#b3261e', fontFamily: 'var(--font-lora)' }}>
                     {errors.message}
                   </p>
                 )}
@@ -262,7 +262,7 @@ export default function ContactContent() {
                 type="submit"
                 disabled={status === 'submitting'}
                 className="text-xs px-6 py-2.5 rounded transition-all duration-200 disabled:opacity-60"
-                style={{ backgroundColor: '#12355B', color: '#ffffff', fontFamily: "'Lora', serif" }}
+                style={{ backgroundColor: '#12355B', color: '#ffffff', fontFamily: 'var(--font-lora)' }}
               >
                 {status === 'submitting' ? 'Sending…' : 'Send message'}
               </button>
@@ -274,7 +274,7 @@ export default function ContactContent() {
             <div className="rounded-lg p-5 sticky top-20" style={{ backgroundColor: '#ffffff' }}>
               <h4
                 className="text-sm font-semibold mb-4"
-                style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
               >
                 Get in Touch
               </h4>
@@ -284,7 +284,7 @@ export default function ContactContent() {
 
                 <div className="flex items-start gap-3">
                   <Mail size={16} style={{ color: '#2a9d8f' }} className="flex-shrink-0 mt-0.5" />
-                  <p className="text-xs" style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+                  <p className="text-xs" style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     P.O. Box 450–90200, Kitui, Kenya
                   </p>
                 </div>
@@ -295,7 +295,7 @@ export default function ContactContent() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 text-center text-xs py-2 rounded w-full hover:opacity-90"
-                style={{ backgroundColor: '#12355B', color: '#ffffff', fontFamily: "'Lora', serif" }}
+                style={{ backgroundColor: '#12355B', color: '#ffffff', fontFamily: 'var(--font-lora)' }}
               >
                 <ExternalLink size={14} />
                 Connect on LinkedIn

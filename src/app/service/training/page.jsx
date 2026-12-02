@@ -14,21 +14,21 @@ export default function TrainingPage() {
       <div className="max-w-6xl mx-auto px-6 pb-12">
 
         <h1 className="text-2xl font-bold uppercase tracking-wide mb-2"
-          style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
           Training & Certifications
         </h1>
 
         <p className="text-sm leading-relaxed mb-2 max-w-3xl"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           {trainingIntro.description}
         </p>
         <p className="text-sm leading-relaxed mb-8 max-w-3xl"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           {trainingIntro.closing}
         </p>
 
         <h3 className="text-xl font-medium mb-5"
-          style={{ fontFamily: "'Playfair Display', serif", color: '#1b2a38' }}>
+          style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}>
           Training Areas
         </h3>
 
@@ -47,7 +47,7 @@ export default function TrainingPage() {
               </div>
               <p
                 className="text-sm font-medium"
-                style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
               >
                 {area}
               </p>

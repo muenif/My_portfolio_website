@@ -14,11 +14,11 @@ export default function PublicationsPage() {
 
       <div className="max-w-6xl mx-auto px-6 pb-12">
         <h1 className="text-2xl font-bold uppercase tracking-wide mb-2"
-          style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
           Publications
         </h1>
         <p className="text-sm leading-relaxed mb-6 max-w-2xl"
-          style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           My publication portfolio reflects interdisciplinary contributions across Artificial Intelligence,
           Machine Learning, Health Informatics, Information Systems, Software Engineering, and Responsible Technology.
           My research has been published in peer-reviewed journals and international scholarly platforms with

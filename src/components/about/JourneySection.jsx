@@ -14,7 +14,7 @@ export default function JourneySection({ journeyParagraphs }) {
       <h3
         className="text-2xl font-medium mb-3 text-center md:text-left"
         style={{
-          fontFamily: "'Playfair Display', serif",
+          fontFamily: 'var(--font-playfair)',
           color: '#1b2a38',
         }}
       >
@@ -28,7 +28,7 @@ export default function JourneySection({ journeyParagraphs }) {
             key={i}
             className="text-sm leading-relaxed mb-3"
             style={{
-              fontFamily: "'Lora', serif",
+              fontFamily: 'var(--font-lora)',
               color: '#1b2a38',
             }}
           >
@@ -44,7 +44,7 @@ export default function JourneySection({ journeyParagraphs }) {
             key={i}
             className="text-sm leading-relaxed mb-3"
             style={{
-              fontFamily: "'Lora', serif",
+              fontFamily: 'var(--font-lora)',
               color: '#1b2a38',
             }}
           >

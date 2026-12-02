@@ -24,7 +24,7 @@ export default function PublicationsBrowser() {
             style={{
               backgroundColor: activeTab === tab ? '#12355B' : '#ffffff',
               color: activeTab === tab ? '#ffffff' : '#1b2a38',
-              fontFamily: "'Lora', serif",
+              fontFamily: 'var(--font-lora)',
               border: '1px solid #12355B22',
             }}
             className="text-xs px-4 py-2 rounded transition-all duration-200">
@@ -38,7 +38,7 @@ export default function PublicationsBrowser() {
         {/* Publications List */}
         <div className="flex-1 space-y-3">
           {filtered.length === 0 ? (
-            <p className="text-sm" style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+            <p className="text-sm" style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
               No publications found in this category.
             </p>
           ) : (
@@ -66,15 +66,15 @@ export default function PublicationsBrowser() {
                   <div className="flex items-start justify-between gap-3">
                     <div>
                       <p className="text-sm font-semibold mb-1"
-                        style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
+                        style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
                         {pub.title}
                       </p>
                       <p className="text-xs mb-0.5"
-                        style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+                        style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                         {pub.authors}
                       </p>
                       <p className="text-xs"
-                        style={{ fontFamily: "'Lora', serif", color: '#2a9d8f' }}>
+                        style={{ fontFamily: 'var(--font-lora)', color: '#2a9d8f' }}>
                         {pub.journal} · {pub.year}
                       </p>
                     </div>
@@ -96,18 +96,18 @@ export default function PublicationsBrowser() {
         <div className="lg:w-56 flex-shrink-0">
           <div className="rounded-lg p-5 sticky top-20" style={{ backgroundColor: '#ffffff' }}>
             <h4 className="text-sm font-semibold mb-4"
-              style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
+              style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
               At a Glance
             </h4>
             <div className="space-y-3 mb-5">
               {atAGlance.map((item) => (
                 <div key={item.label} className="flex justify-between items-center">
                   <span className="text-xs"
-                    style={{ fontFamily: "'Lora', serif", color: '#1b2a38' }}>
+                    style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     {item.label}
                   </span>
                   <span className="text-sm font-bold"
-                    style={{ fontFamily: "'Lora', serif", color: '#12355B' }}>
+                    style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
                     {item.value}
                   </span>
                 </div>
@@ -116,13 +116,13 @@ export default function PublicationsBrowser() {
             <a href={PROFILE_LINKS.googleScholar}
               target="_blank" rel="noopener noreferrer"
               className="block text-center text-xs py-2 rounded w-full hover:opacity-90 mb-2"
-              style={{ backgroundColor: '#12355B', color: '#ffffff', fontFamily: "'Lora', serif" }}>
+              style={{ backgroundColor: '#12355B', color: '#ffffff', fontFamily: 'var(--font-lora)' }}>
               Google Scholar
             </a>
             <a href={PROFILE_LINKS.orcid}
               target="_blank" rel="noopener noreferrer"
               className="block text-center text-xs py-2 rounded w-full hover:opacity-90"
-              style={{ backgroundColor: '#2a9d8f', color: '#ffffff', fontFamily: "'Lora', serif" }}>
+              style={{ backgroundColor: '#2a9d8f', color: '#ffffff', fontFamily: 'var(--font-lora)' }}>
               ORCID Profile
             </a>
           </div>

@@ -29,7 +29,7 @@ export default function AboutPage() {
         <div className="flex items-center justify-between mb-5">
           <h1
             className="text-2xl font-bold uppercase tracking-wide text-center md:text-left"
-            style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+            style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
           >
             About Me
           </h1>
@@ -61,7 +61,7 @@ export default function AboutPage() {
             {/* Education Background */}
             <h3
               className="text-xl font-medium mt-6 mb-4 text-center md:text-left"
-              style={{ fontFamily: "'Playfair Display', serif", color: '#1b2a38' }}
+              style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
             >
               Education Background
             </h3>
@@ -81,19 +81,19 @@ export default function AboutPage() {
                   <div>
                     <p
                       className="text-sm font-semibold"
-                      style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+                      style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
                     >
                       {edu.degree}
                     </p>
                     <p
                       className="text-xs"
-                      style={{ fontFamily: "'Lora', serif", color: '#2a9d8f' }}
+                      style={{ fontFamily: 'var(--font-lora)', color: '#2a9d8f' }}
                     >
                       {edu.field}
                     </p>
                     <p
                       className="text-xs mt-0.5"
-                      style={{ fontFamily: "'Lora', serif", color: '#1b2a38AA' }}
+                      style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38AA' }}
                     >
                       {edu.institution} · {edu.year}
                     </p>
@@ -114,13 +114,13 @@ export default function AboutPage() {
             <div key={stat.label} className="text-center">
               <p
                 className="text-2xl font-bold"
-                style={{ fontFamily: "'Playfair Display', serif", color: '#2a9d8f' }}
+                style={{ fontFamily: 'var(--font-playfair)', color: '#2a9d8f' }}
               >
                 {stat.value}
               </p>
               <p
                 className="text-xs mt-1"
-                style={{ fontFamily: "'Lora', serif", color: '#ffffffBB' }}
+                style={{ fontFamily: 'var(--font-lora)', color: '#ffffffBB' }}
               >
                 {stat.label}
               </p>
@@ -132,7 +132,7 @@ export default function AboutPage() {
         <div className="mb-8">
           <h3
             className="text-sm font-semibold uppercase tracking-widest mb-3"
-            style={{ fontFamily: "'Lora', serif", color: '#12355B' }}
+            style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
           >
             Areas of Expertise
           </h3>
@@ -144,7 +144,7 @@ export default function AboutPage() {
                 style={{
                   backgroundColor: '#ffffff',
                   color: '#12355B',
-                  fontFamily: "'Lora', serif",
+                  fontFamily: 'var(--font-lora)',
                   border: '1px solid #12355B22',
                 }}
               >
@@ -158,7 +158,7 @@ export default function AboutPage() {
         <div className="text-center mb-6">
           <h3
             className="text-2xl font-medium"
-            style={{ fontFamily: "'Playfair Display', serif", color: '#1b2a38' }}
+            style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
           >
             What Inspires Me
           </h3>
@@ -184,13 +184,13 @@ export default function AboutPage() {
                 )}
                 <h4
                   className="text-base font-semibold mb-2"
-                  style={{ fontFamily: "'Playfair Display', serif", color: '#1b2a38' }}
+                  style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
                 >
                   {item.title}
                 </h4>
                 <p
                   className="text-xs leading-relaxed"
-                  style={{ fontFamily: "'Lora', serif", color: '#1b2a38AA' }}
+                  style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38AA' }}
                 >
                   {item.description}
                 </p>
