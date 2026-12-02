@@ -44,12 +44,12 @@ export default function TeachingPortfolioPage() {
 </div>
 
         {/* Teaching Areas */}
-        <h3
+        <h2
           className="text-xl font-medium mb-5"
           style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
         >
           Teaching Areas
-        </h3>
+        </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {teachingAreas.map((area) => (
             <div

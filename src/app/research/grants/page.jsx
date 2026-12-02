@@ -23,10 +23,10 @@ export default function GrantsPage() {
         </p>
 
         {/* ── RESEARCH GRANTS ── */}
-        <h3 className="text-xl font-medium mb-5"
+        <h2 className="text-xl font-medium mb-5"
           style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           Research Grants Won
-        </h3>
+        </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-12">
           {areasSupported.map((grant) => (
@@ -37,13 +37,13 @@ export default function GrantsPage() {
                   <DollarSign size={16} style={{ color: '#2a9d8f' }} />
                 </div>
                 <div className="flex-1">
-                  <h4 className="text-sm font-semibold mb-1"
+                  <h3 className="text-sm font-semibold mb-1"
                     style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     {grant.title}
-                  </h4>
+                  </h3>
                   <div className="flex flex-wrap gap-2 mb-2">
                     <span className="text-xs px-2 py-0.5 rounded-full"
-                      style={{ backgroundColor: '#E8F3EA', color: '#2a9d8f', fontFamily: 'var(--font-lora)' }}>
+                      style={{ backgroundColor: '#E8F3EA', color: '#1a7266', fontFamily: 'var(--font-lora)' }}>
                       {grant.funder}
                     </span>
                     <span className="text-xs px-2 py-0.5 rounded-full"
@@ -51,7 +51,7 @@ export default function GrantsPage() {
                       {grant.year}
                     </span>
                     <span className="text-xs px-2 py-0.5 rounded-full font-semibold"
-                      style={{ backgroundColor: '#2a9d8f11', color: '#2a9d8f', fontFamily: 'var(--font-lora)' }}>
+                      style={{ backgroundColor: '#2a9d8f11', color: '#1a7266', fontFamily: 'var(--font-lora)' }}>
                       {grant.amount}
                     </span>
                   </div>
@@ -66,10 +66,10 @@ export default function GrantsPage() {
         </div>
 
         {/* ── ONGOING PROJECTS ── */}
-        <h3 className="text-xl font-medium mb-5"
+        <h2 className="text-xl font-medium mb-5"
           style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           Ongoing Projects
-        </h3>
+        </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {ongoingProjects.map((project) => (
@@ -80,13 +80,13 @@ export default function GrantsPage() {
                   <Briefcase size={16} style={{ color: '#2a9d8f' }} />
                 </div>
                 <div className="flex-1">
-                  <h4 className="text-sm font-semibold mb-1"
+                  <h3 className="text-sm font-semibold mb-1"
                     style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                     {project.title}
-                  </h4>
+                  </h3>
                   <div className="flex flex-wrap gap-2 mb-2">
                     <span className="text-xs px-2 py-0.5 rounded-full"
-                      style={{ backgroundColor: '#E8F3EA', color: '#2a9d8f', fontFamily: 'var(--font-lora)' }}>
+                      style={{ backgroundColor: '#E8F3EA', color: '#1a7266', fontFamily: 'var(--font-lora)' }}>
                       {project.role}
                     </span>
                     <span className="text-xs px-2 py-0.5 rounded-full"

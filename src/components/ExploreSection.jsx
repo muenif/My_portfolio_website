@@ -47,7 +47,7 @@ export default function ExploreSection() {
                 <h3 style={{ color: '#1b2a38' }} className="font-lora text-sm font-semibold mb-1">
                   {card.title}
                 </h3>
-                <p style={{ color: '#1b2a3899' }} className="font-lora text-xs leading-relaxed">
+                <p style={{ color: '#1b2a38B3' }} className="font-lora text-xs leading-relaxed">
                   {card.description}
                 </p>
               </Link>

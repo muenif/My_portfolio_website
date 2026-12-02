@@ -27,10 +27,10 @@ export default function ProfessionalServicePage() {
           {professionalIntro.closing}
         </p>
 
-        <h3 className="text-xl font-medium mb-5"
+        <h2 className="text-xl font-medium mb-5"
           style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           My Contributions
-        </h3>
+        </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {professionalContributions.map((item) => (
@@ -39,10 +39,10 @@ export default function ProfessionalServicePage() {
                 style={{ backgroundColor: '#E8F3EA' }}>
                 <Star size={17} style={{ color: '#2a9d8f' }} />
               </div>
-              <h4 className="text-sm font-semibold mb-2"
+              <h3 className="text-sm font-semibold mb-2"
                 style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                 {item.title}
-              </h4>
+              </h3>
               <p className="text-xs leading-relaxed"
                 style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
                 {item.description}

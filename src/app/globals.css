@@ -9,14 +9,18 @@
 
   --color-primary: #1b2a38;
   --color-accent: #2a9d8f;
+  /* Darker teal for text and white-on-teal buttons: meets WCAG AA (4.5:1) on white and mint. */
+  --color-accent-strong: #1a7266;
   --color-hero: #031b33;
   --color-explore-bg: #e8f0eb;
   --color-footer-bg: #0d1f2d;
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
   body {
     @apply antialiased;

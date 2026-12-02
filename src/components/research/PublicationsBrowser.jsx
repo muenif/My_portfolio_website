@@ -18,9 +18,9 @@ export default function PublicationsBrowser() {
   return (
     <>
       {/* Filter Tabs */}
-      <div className="flex flex-wrap gap-2 mb-6">
+      <div className="flex flex-wrap gap-2 mb-6" role="group" aria-label="Filter publications by type">
         {tabs.map((tab) => (
-          <button key={tab} onClick={() => setActiveTab(tab)}
+          <button key={tab} type="button" aria-pressed={activeTab === tab} onClick={() => setActiveTab(tab)}
             style={{
               backgroundColor: activeTab === tab ? '#12355B' : '#ffffff',
               color: activeTab === tab ? '#ffffff' : '#1b2a38',
@@ -50,7 +50,6 @@ export default function PublicationsBrowser() {
                     href: pub.link,
                     target: '_blank',
                     rel: 'noopener noreferrer',
-                    'aria-label': `View publication: ${pub.title}`,
                   }
                 : {};
 
@@ -74,16 +73,20 @@ export default function PublicationsBrowser() {
                         {pub.authors}
                       </p>
                       <p className="text-xs"
-                        style={{ fontFamily: 'var(--font-lora)', color: '#2a9d8f' }}>
+                        style={{ fontFamily: 'var(--font-lora)', color: '#1a7266' }}>
                         {pub.journal} · {pub.year}
                       </p>
                     </div>
                     {hasLink && (
-                      <ExternalLink
-                        size={15}
-                        style={{ color: '#2a9d8f' }}
-                        className="flex-shrink-0 mt-0.5"
-                      />
+                      <>
+                        <span className="sr-only">(opens in a new tab)</span>
+                        <ExternalLink
+                          size={15}
+                          style={{ color: '#2a9d8f' }}
+                          className="flex-shrink-0 mt-0.5"
+                          aria-hidden="true"
+                        />
+                      </>
                     )}
                   </div>
                 </CardTag>
@@ -95,10 +98,10 @@ export default function PublicationsBrowser() {
         {/* At a Glance Sidebar */}
         <div className="lg:w-56 flex-shrink-0">
           <div className="rounded-lg p-5 sticky top-20" style={{ backgroundColor: '#ffffff' }}>
-            <h4 className="text-sm font-semibold mb-4"
+            <h2 className="text-sm font-semibold mb-4"
               style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
               At a Glance
-            </h4>
+            </h2>
             <div className="space-y-3 mb-5">
               {atAGlance.map((item) => (
                 <div key={item.label} className="flex justify-between items-center">
@@ -122,7 +125,7 @@ export default function PublicationsBrowser() {
             <a href={PROFILE_LINKS.orcid}
               target="_blank" rel="noopener noreferrer"
               className="block text-center text-xs py-2 rounded w-full hover:opacity-90"
-              style={{ backgroundColor: '#2a9d8f', color: '#ffffff', fontFamily: 'var(--font-lora)' }}>
+              style={{ backgroundColor: '#1a7266', color: '#ffffff', fontFamily: 'var(--font-lora)' }}>
               ORCID Profile
             </a>
           </div>

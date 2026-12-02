@@ -59,12 +59,12 @@ export default function AboutPage() {
             <JourneySection journeyParagraphs={journeyParagraphs} />
 
             {/* Education Background */}
-            <h3
+            <h2
               className="text-xl font-medium mt-6 mb-4 text-center md:text-left"
               style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
             >
               Education Background
-            </h3>
+            </h2>
             <div className="space-y-3">
               {education.map((edu) => (
                 <div
@@ -87,7 +87,7 @@ export default function AboutPage() {
                     </p>
                     <p
                       className="text-xs"
-                      style={{ fontFamily: 'var(--font-lora)', color: '#2a9d8f' }}
+                      style={{ fontFamily: 'var(--font-lora)', color: '#1a7266' }}
                     >
                       {edu.field}
                     </p>
@@ -130,12 +130,12 @@ export default function AboutPage() {
 
         {/* Expertise Tags */}
         <div className="mb-8">
-          <h3
+          <h2
             className="text-sm font-semibold uppercase tracking-widest mb-3"
             style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}
           >
             Areas of Expertise
-          </h3>
+          </h2>
           <div className="flex flex-wrap gap-2">
             {expertiseTags.map((tag) => (
               <span
@@ -156,13 +156,13 @@ export default function AboutPage() {
 
         {/* What Inspires Me */}
         <div className="text-center mb-6">
-          <h3
+          <h2
             className="text-2xl font-medium"
             style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
           >
             What Inspires Me
-          </h3>
-          <p style={{ color: '#2a9d8f' }} className="text-lg mt-1">···</p>
+          </h2>
+          <p aria-hidden="true" style={{ color: '#1a7266' }} className="text-lg mt-1">···</p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -182,12 +182,12 @@ export default function AboutPage() {
                     <Icon size={18} style={{ color: '#2a9d8f' }} />
                   </div>
                 )}
-                <h4
+                <h3
                   className="text-base font-semibold mb-2"
                   style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
                 >
                   {item.title}
-                </h4>
+                </h3>
                 <p
                   className="text-xs leading-relaxed"
                   style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38AA' }}

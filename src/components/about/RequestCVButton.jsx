@@ -29,7 +29,7 @@ export default function RequestCVButton() {
     <a
       href={MAILTO_URL}
       onClick={handleClick}
-      style={{ backgroundColor: '#2a9d8f', color: '#ffffff', fontFamily: 'var(--font-lora)' }}
+      style={{ backgroundColor: '#1a7266', color: '#ffffff', fontFamily: 'var(--font-lora)' }}
       className="flex items-center gap-2 text-sm px-4 py-2 rounded hover:opacity-90 transition-all"
     >
       <Mail size={14} />

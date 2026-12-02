@@ -11,7 +11,7 @@ export default function JourneySection({ journeyParagraphs }) {
 
   return (
     <>
-      <h3
+      <h2
         className="text-2xl font-medium mb-3 text-center md:text-left"
         style={{
           fontFamily: 'var(--font-playfair)',
@@ -19,7 +19,7 @@ export default function JourneySection({ journeyParagraphs }) {
         }}
       >
         My Journey
-      </h3>
+      </h2>
 
       {/* Desktop */}
       <div className="hidden md:block">
@@ -54,8 +54,10 @@ export default function JourneySection({ journeyParagraphs }) {
 
         {journeyParagraphs.length > 1 && (
           <button
+            type="button"
+            aria-expanded={expanded}
             onClick={() => setExpanded(!expanded)}
-            className="text-[#2a9d8f] font-medium text-sm hover:underline"
+            className="text-[#1a7266] font-medium text-sm hover:underline"
           >
             {expanded ? 'Read Less' : 'Read More'}
           </button>
