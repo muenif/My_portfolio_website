@@ -1,6 +1,7 @@
-import { professionalIntro, professionalContributions } from '@/data/serviceData';
+import { professionalIntro, professionalContributions, externalExaminer, thesisExamination, editorialService, memberships, intellectualProperty } from '@/data/serviceData';
 import { Star } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import RecordList, { RecordSectionHeading } from '@/components/RecordList';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata('/service/professional');
@@ -50,6 +51,22 @@ export default function ProfessionalServicePage() {
             </div>
           ))}
         </div>
+
+
+        <RecordSectionHeading>External & Internal Examiner</RecordSectionHeading>
+        <RecordList items={externalExaminer.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
+
+        <RecordSectionHeading>Thesis Examination</RecordSectionHeading>
+        <RecordList items={thesisExamination.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
+
+        <RecordSectionHeading>Peer Review</RecordSectionHeading>
+        <RecordList items={editorialService.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
+
+        <RecordSectionHeading>Professional Memberships</RecordSectionHeading>
+        <RecordList columns={2} items={memberships.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
+
+        <RecordSectionHeading>Intellectual Property</RecordSectionHeading>
+        <RecordList items={intellectualProperty.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
 
       </div>
     </div>

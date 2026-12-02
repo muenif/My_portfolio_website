@@ -14,7 +14,7 @@ export default function GrantsPage() {
 
         <h1 className="text-2xl font-bold uppercase tracking-wide mb-2"
           style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
-          Grants won & Projects
+          Research Grants & Projects
         </h1>
         <p className="text-sm leading-relaxed mb-8 max-w-2xl"
           style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>

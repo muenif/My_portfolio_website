@@ -1,6 +1,6 @@
-import { conferencesIntro, conferenceEngagements } from '@/data/serviceData';
-import { Mic2 } from 'lucide-react';
+import { conferencesIntro, conferenceEvents } from '@/data/serviceData';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import RecordList, { RecordSectionHeading } from '@/components/RecordList';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata('/service/conferences');
@@ -22,34 +22,15 @@ export default function ConferencesPage() {
           style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           {conferencesIntro.description}
         </p>
-        <p className="text-sm leading-relaxed mb-8 max-w-3xl"
+        <p className="text-sm leading-relaxed max-w-3xl"
           style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
           {conferencesIntro.closing}
         </p>
 
-        <h2 className="text-xl font-medium mb-5"
-          style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
-          My Engagements
-        </h2>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {conferenceEngagements.map((item) => (
-            <div key={item.id} className="rounded-lg p-5" style={{ backgroundColor: '#ffffff' }}>
-              <div className="w-9 h-9 rounded-full flex items-center justify-center mb-3"
-                style={{ backgroundColor: '#E8F3EA' }}>
-                <Mic2 size={17} style={{ color: '#2a9d8f' }} />
-              </div>
-              <h3 className="text-sm font-semibold mb-2"
-                style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
-                {item.title}
-              </h3>
-              <p className="text-xs leading-relaxed"
-                style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
-                {item.description}
-              </p>
-            </div>
-          ))}
-        </div>
+        <RecordSectionHeading>Invited Talks, Conferences & Workshops</RecordSectionHeading>
+        <RecordList
+          items={conferenceEvents.map((event) => ({ key: `${event.period}-${event.title}`, ...event }))}
+        />
 
       </div>
     </div>

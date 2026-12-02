@@ -2,10 +2,12 @@
 
 import { useState } from 'react';
 import { ExternalLink } from 'lucide-react';
-import { publications, atAGlance } from '@/data/researchData';
+import { publications, publicationCategories, atAGlance, scholarMetrics } from '@/data/researchData';
 import { PROFILE_LINKS } from '@/lib/site';
 
-const tabs = ['All', 'Journal', 'Books Chapters', 'Reports'];
+const tabs = ['All', ...publicationCategories];
+const countFor = (tab) =>
+  tab === 'All' ? publications.length : publications.filter((p) => p.category === tab).length;
 
 // Interactive part of the Publications page: category filter, list, and sidebar.
 export default function PublicationsBrowser() {
@@ -28,7 +30,7 @@ export default function PublicationsBrowser() {
               border: '1px solid #12355B22',
             }}
             className="text-xs px-4 py-2 rounded transition-all duration-200">
-            {tab}
+            {tab} <span className="opacity-70">({countFor(tab)})</span>
           </button>
         ))}
       </div>
@@ -43,7 +45,7 @@ export default function PublicationsBrowser() {
             </p>
           ) : (
             filtered.map((pub) => {
-              const hasLink = pub.link && pub.link !== '#';
+              const hasLink = Boolean(pub.link);
               const CardTag = hasLink ? 'a' : 'div';
               const cardProps = hasLink
                 ? {
@@ -74,7 +76,7 @@ export default function PublicationsBrowser() {
                       </p>
                       <p className="text-xs"
                         style={{ fontFamily: 'var(--font-lora)', color: '#1a7266' }}>
-                        {pub.journal} · {pub.year}
+                        {pub.venue} · {pub.year}
                       </p>
                     </div>
                     {hasLink && (
@@ -102,7 +104,7 @@ export default function PublicationsBrowser() {
               style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
               At a Glance
             </h2>
-            <div className="space-y-3 mb-5">
+            <div className="space-y-3 mb-3">
               {atAGlance.map((item) => (
                 <div key={item.label} className="flex justify-between items-center">
                   <span className="text-xs"
@@ -116,6 +118,10 @@ export default function PublicationsBrowser() {
                 </div>
               ))}
             </div>
+            <p className="text-[11px] leading-snug mb-4"
+              style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
+              Citation metrics from Google Scholar, as at {scholarMetrics.asOf}.
+            </p>
             <a href={PROFILE_LINKS.googleScholar}
               target="_blank" rel="noopener noreferrer"
               className="block text-center text-xs py-2 rounded w-full hover:opacity-90 mb-2"

@@ -283,7 +283,7 @@ export default function ContactContent() {
                 <div className="flex items-start gap-3">
                   <Mail size={16} style={{ color: '#2a9d8f' }} className="flex-shrink-0 mt-0.5" aria-hidden="true" />
                   <p className="text-xs" style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
-                    P.O. Box 450–90200, Kitui, Kenya
+                    P.O. Box 87–90205, Kitui, Kenya
                   </p>
                 </div>
               </div>
