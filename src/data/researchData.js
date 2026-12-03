@@ -329,6 +329,14 @@ export const areasSupported = [
 export const ongoingProjects = [
   {
     id: 1,
+    title: 'MLINZI-UoEm: Detecting Sensitive University Information Before It Reaches AI Tools',
+    role: 'Project Lead',
+    year: 'Nov 2026 – Present',
+    description:
+      'Led the University of Embu "Deep Learners" team (with Philemon Kipngetich and Paul Mburu) in the AI Research Foundations for Higher Education Capstone Hackathon. Built a research prototype that checks English, Kiswahili and mixed text before staff paste it into external AI tools, and decides to allow, redact or block it. Fine-tuned AfroXLMR-base and XLM-R-base on about 1,200 synthetic examples, reaching a mean sensitive-detail F1 of 0.97 over five seeds, and evaluated it against Microsoft Presidio and rule-based baselines. Code: github.com/mlinzi-uoem/mlinzi-uoem.',
+  },
+  {
+    id: 2,
     title: 'Africa AI Upskilling Programme: Institutional Lead and AI Champion',
     role: 'Institutional Lead & AI Champion',
     year: '2026 – Present',
@@ -336,7 +344,7 @@ export const ongoingProjects = [
       'Leading the University of Embu team of AI Champions and Teaching Assistants in rolling out the Google DeepMind AI Research Foundations course to students, with each AI Champion expected to enrol at least 220 students and integrate the curriculum into the semester timetable. Partners: FATE Foundation, AIMS and Google.org.',
   },
   {
-    id: 2,
+    id: 3,
     title: 'University of Embu Counselling Service Platform',
     role: 'Project Lead & Developer',
     year: '2026 – Present',
@@ -344,7 +352,7 @@ export const ongoingProjects = [
       'Co-led the design and development of a digital counselling platform supporting student mental health and wellbeing, covering system architecture, confidential support access, guided self-help resources, and digital screening and referral workflows. Coordinated requirements with counsellors and university units, and built in data privacy safeguards, ethical AI principles, and responsible data governance for secure, scalable deployment.',
   },
   {
-    id: 3,
+    id: 4,
     title: 'Stamind: AI-Powered Mental Health Platform for University Students',
     role: 'Principal Investigator',
     year: '2023 – Present',
@@ -352,7 +360,7 @@ export const ongoingProjects = [
       'An AI-enabled mobile application designed for the local context to support early detection and intervention. Stamind integrates a depression screening tool, an AI chatbot for mental health support and suicide prevention, a digital resource repository, and secure real-time communication with support services. Registered with the Kenya Copyright Board (KECOBO) in November 2026.',
   },
   {
-    id: 4,
+    id: 5,
     title: 'AI Ethics and Data Governance Youth Capacity Building Initiative',
     role: 'Project Lead',
     year: '2025 – Present',
@@ -360,7 +368,7 @@ export const ongoingProjects = [
       'Designed and launched practical training on responsible AI use, data privacy, digital rights, bias awareness, and the safe use of AI tools, delivered through workshops and outreach with young people and education institutions.',
   },
   {
-    id: 5,
+    id: 6,
     title: 'AI for Climate-Smart Cowpea Production Initiative',
     role: 'Project Lead',
     year: '2026 – Present',
