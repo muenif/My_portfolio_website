@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import JourneySection from '@/components/about/JourneySection';
 import RequestCVButton from '@/components/about/RequestCVButton';
-import { GraduationCap, Users, Lightbulb } from 'lucide-react';
-import { inspirations, journeyParagraphs, education, stats, expertiseTags, quote } from '@/data/aboutData';
+import { GraduationCap, Users, Lightbulb, Briefcase } from 'lucide-react';
+import { inspirations, journeyParagraphs, education, experience, stats, expertiseTags } from '@/data/aboutData';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import { pageMetadata } from '@/lib/site';
@@ -97,6 +97,14 @@ export default function AboutPage() {
                     >
                       {edu.institution} · {edu.year}
                     </p>
+                    {edu.thesis && (
+                      <p
+                        className="text-xs mt-1 italic"
+                        style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}
+                      >
+                        Thesis: {edu.thesis}
+                      </p>
+                    )}
                   </div>
                 </div>
               ))}
@@ -126,6 +134,43 @@ export default function AboutPage() {
               </p>
             </div>
           ))}
+        </div>
+
+        {/* Professional Experience */}
+        <div className="mb-8">
+          <h2
+            className="text-xl font-medium mb-4"
+            style={{ fontFamily: 'var(--font-playfair)', color: '#1b2a38' }}
+          >
+            Professional Experience
+          </h2>
+          <ol className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {experience.map((job) => (
+              <li
+                key={job.id}
+                className="flex gap-4 items-start p-3 rounded-lg"
+                style={{ backgroundColor: '#ffffff' }}
+              >
+                <div
+                  className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5"
+                  style={{ backgroundColor: '#E8F3EA' }}
+                >
+                  <Briefcase size={16} style={{ color: '#2a9d8f' }} aria-hidden="true" />
+                </div>
+                <div>
+                  <p className="text-sm font-semibold" style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
+                    {job.role}
+                  </p>
+                  <p className="text-xs mt-0.5" style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
+                    {job.organisation}
+                  </p>
+                  <p className="text-xs mt-0.5" style={{ fontFamily: 'var(--font-lora)', color: '#1a7266' }}>
+                    {job.period}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
 
         {/* Expertise Tags */}

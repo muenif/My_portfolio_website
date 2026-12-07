@@ -9,6 +9,7 @@ import {
 } from '@/lib/site';
 import { education } from '@/data/aboutData';
 import { researchInterests } from '@/data/researchData';
+import { memberships } from '@/data/serviceData';
 
 // schema.org Person describing Dr. Faith Mueni Musyoka. Rendered on every page
 // (via the root layout) so search engines can connect the whole site to one person.
@@ -22,18 +23,23 @@ export const person = {
   familyName: 'Musyoka',
   url: SITE_URL,
   image: absoluteUrl('/images/profile.jpg'),
-  jobTitle: 'Senior Lecturer in Computing and Information Technology',
+  jobTitle: 'Senior Lecturer and Chair of Department, Computing and Information Technology',
   description: SITE_DESCRIPTION,
   worksFor: {
     '@type': 'CollegeOrUniversity',
     name: 'University of Embu',
     address: { '@type': 'PostalAddress', addressLocality: 'Embu', addressCountry: 'KE' },
   },
-  alumniOf: [...new Set(education.map((edu) => edu.institution.trim()))].map((name) => ({
+  affiliation: {
+    '@type': 'Organization',
+    name: 'African Institute for Capacity Development (AICAD)',
+  },
+  alumniOf: [...new Set(education.map((edu) => edu.institution.replace(/, Kenya$/, '').trim()))].map((name) => ({
     '@type': 'CollegeOrUniversity',
     name,
   })),
   knowsAbout: researchInterests,
+  memberOf: memberships.map((m) => ({ '@type': 'Organization', name: m.title })),
   sameAs: [PROFILE_LINKS.orcid, PROFILE_LINKS.googleScholar, PROFILE_LINKS.linkedin],
 };
 

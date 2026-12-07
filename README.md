@@ -54,6 +54,20 @@ This project requires one environment variable for the contact form to work.
 - If deployed without this variable set, the contact form shows an error toast instead of failing silently.
 
 
+## Updating content
+
+All page content lives in `src/data/` and mirrors the CV:
+
+| File | Pages |
+|---|---|
+| `heroData.js`, `exploreCards.js` | Home page |
+| `aboutData.js` | About: biography, education, professional experience, headline figures |
+| `researchData.js` | Research profile, publications (with `scholarMetrics` — update the citation figures and date from Google Scholar), grants, projects |
+| `teachingData.js` | Teaching portfolio and postgraduate supervision (completed and ongoing students) |
+| `serviceData.js` | Leadership, committees, curriculum, examiner roles, memberships, conferences and talks, certifications |
+
+Lists are ordered most recent first. The publication counts on the Publications page are calculated automatically.
+
 ## SEO
 
 SEO settings live in one place, `src/lib/site.js`:

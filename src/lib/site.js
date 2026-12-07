@@ -6,7 +6,7 @@ export const SITE_URL = 'https://www.drfaithmueni.com';
 export const SITE_NAME = 'Dr. Faith Mueni Musyoka';
 export const SITE_TAGLINE = 'Senior Lecturer & Researcher, University of Embu';
 export const SITE_DESCRIPTION =
-  'Official academic portfolio of Dr. Faith Mueni Musyoka — Senior Lecturer in Computing & Information Technology at the University of Embu, Kenya, researching Artificial Intelligence, Health Informatics, and Data Governance.';
+  'Dr. Faith Mueni Musyoka, Senior Lecturer and Chair of Computing & IT at the University of Embu, Kenya: research in AI, health informatics, and data governance.';
 export const LOCALE = 'en_KE';
 
 export const PROFILE_LINKS = {
@@ -39,31 +39,31 @@ export const pages = [
     path: '/about',
     title: 'About',
     description:
-      'About Dr. Faith Mueni Musyoka: academic journey, education (PhD in Information Technology), areas of expertise, and what drives her work in AI, health informatics, and responsible technology.',
+      'Biography of Dr. Faith Mueni Musyoka: PhD in Information Technology, professional experience, and expertise in AI, health informatics, and data governance.',
   },
   {
     path: '/research',
     title: 'Research',
     description:
-      'Research by Dr. Faith Mueni Musyoka in Artificial Intelligence, Machine Learning, Health Informatics, IoT, and Data Governance — research profile, publications, and funded projects.',
+      'Research by Dr. Faith Mueni Musyoka in AI, machine learning, health informatics, IoT, and data governance: profile, publications, and funded projects.',
   },
   {
     path: '/research/profile',
     title: 'Research Profile',
     description:
-      'Research interests and current themes of Dr. Faith Mueni Musyoka: responsible AI and data governance, health informatics and IoT, and machine learning for predictive modelling.',
+      'Research interests of Dr. Faith Mueni Musyoka: responsible AI and data governance, health informatics and IoT, and machine learning for prediction.',
   },
   {
     path: '/research/publications',
     title: 'Publications',
     description:
-      'Peer-reviewed journal articles, book chapters, and reports by Dr. Faith Mueni Musyoka on Artificial Intelligence, Machine Learning, Health Informatics, Information Systems, and Software Engineering.',
+      'Journal articles, conference papers, and preprints by Dr. Faith Mueni Musyoka on AI, machine learning, health informatics, and data governance.',
   },
   {
     path: '/research/grants',
     title: 'Research Grants & Projects',
     description:
-      'Competitive research grants won and ongoing projects led by Dr. Faith Mueni Musyoka, from AI upskilling for African universities to digital mental-health interventions for youth in Kenya.',
+      'Grants and projects led by Dr. Faith Mueni Musyoka, funded by IDRC, Google.org, AIMS, KENET, and others: from AI upskilling to digital mental health.',
   },
   {
     path: '/teaching',
@@ -75,55 +75,55 @@ export const pages = [
     path: '/teaching/portfolio',
     title: 'Teaching Portfolio',
     description:
-      'Teaching philosophy and courses taught by Dr. Faith Mueni Musyoka, including Big Data Analytics, Artificial Intelligence, Information Systems Security, Software Engineering, and programming.',
+      'Teaching philosophy and courses of Dr. Faith Mueni Musyoka, including Artificial Intelligence, Machine Learning, Big Data Analytics, and Research Methods.',
   },
   {
     path: '/teaching/supervision',
     title: 'Postgraduate Supervision',
     description:
-      'Masters and PhD supervision by Dr. Faith Mueni Musyoka across computing, information systems, AI, machine learning, health informatics, and software engineering — from proposal to publication.',
+      'Masters and PhD students supervised by Dr. Faith Mueni Musyoka in computing, information security, AI, and health informatics, with thesis titles.',
   },
   {
     path: '/service',
     title: 'Service',
     description:
-      'Academic service by Dr. Faith Mueni Musyoka: leadership and administration, curriculum development, professional service, conferences and talks, and training and certifications.',
+      'Academic service by Dr. Faith Mueni Musyoka: leadership, curriculum development, professional service, conferences and talks, and training.',
   },
   {
     path: '/service/leadership',
     title: 'Leadership & Administration',
     description:
-      'Academic leadership of Dr. Faith Mueni Musyoka as Chair of Department: administration, digital transformation, committee leadership, policy development, and institutional partnerships.',
+      'Dr. Faith Mueni Musyoka as Chair of Computing and IT at the University of Embu: departmental leadership, partnerships, and university committees.',
   },
   {
     path: '/service/curriculum',
     title: 'Curriculum Development',
     description:
-      'Curriculum design, review, and implementation by Dr. Faith Mueni Musyoka across undergraduate and postgraduate computing and information technology programmes.',
+      'Curriculum work by Dr. Faith Mueni Musyoka, including the PhD in Information Technology, CBET alignment, and programmes at Embu and Machakos.',
   },
   {
     path: '/service/professional',
     title: 'Professional Service',
     description:
-      'Professional service by Dr. Faith Mueni Musyoka: journal manuscript review, thesis examination, programme review, professional associations, and academic mentorship.',
+      'External examiner roles, thesis examination, peer review, professional memberships, and intellectual property of Dr. Faith Mueni Musyoka.',
   },
   {
     path: '/service/conferences',
     title: 'Conferences & Talks',
     description:
-      'Conferences, invited talks, panels, and workshops by Dr. Faith Mueni Musyoka, including the Global Research Council Sub-Saharan Africa Regional Meeting in Luanda, Angola.',
+      'Invited talks and conferences by Dr. Faith Mueni Musyoka, including the Galien Africa Forum in Dakar and the Global Research Council meeting in Luanda.',
   },
   {
     path: '/service/training',
     title: 'Training & Certifications',
     description:
-      'Professional training and certifications of Dr. Faith Mueni Musyoka in Artificial Intelligence, Cybersecurity, Large Language Models, and emerging technologies.',
+      'Certifications of Dr. Faith Mueni Musyoka, including Google DeepMind AI Research Foundations, UNESCO AI ethics, cybersecurity, and cloud.',
   },
   {
     path: '/contact',
     title: 'Contact',
     description:
-      'Contact Dr. Faith Mueni Musyoka about research collaboration, postgraduate supervision, speaking engagements, or consulting on AI, data governance, and digital innovation.',
+      'Contact Dr. Faith Mueni Musyoka about research collaboration, postgraduate supervision, speaking engagements, or AI and data governance consulting.',
   },
 ];
 
