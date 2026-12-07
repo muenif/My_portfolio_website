@@ -321,7 +321,7 @@ export const areasSupported = [
     amount: 'USD 37,069',
     year: 'Oct 2023 – Oct 2025',
     description:
-      'Principal Investigator. Research on digital interventions for the early detection and prevention of depression and suicide among young people in Kenya.',
+      'Principal Investigator. Research on digital interventions for the early detection and prevention of depression and suicide among young people in Kenya. The project developed AkiliBora, a mobile mental health platform for university students.',
   },
 ];
 
@@ -346,7 +346,7 @@ export const ongoingProjects = [
   {
     id: 3,
     title: 'Stamind: AI-Powered Mental Health Platform for University Students',
-    role: 'Principal Investigator',
+    role: 'Co-Developer & Copyright Holder',
     year: '2023 – Present',
     description:
       'An AI-enabled mobile application designed for the local context to support early detection and intervention. Stamind integrates a depression screening tool, an AI chatbot for mental health support and suicide prevention, a digital resource repository, and secure real-time communication with support services. Registered with the Kenya Copyright Board (KECOBO) in November 2026.',
