@@ -105,7 +105,7 @@ export const pages = [
     path: '/service/professional',
     title: 'Professional Service',
     description:
-      'External examiner roles, thesis examination, peer review, professional memberships, and intellectual property of Dr. Faith Mueni Musyoka.',
+      'External and internal thesis examination, peer review, professional memberships, and intellectual property of Dr. Faith Mueni Musyoka.',
   },
   {
     path: '/service/conferences',

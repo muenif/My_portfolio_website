@@ -1,4 +1,4 @@
-import { professionalIntro, professionalContributions, externalExaminer, thesisExamination, editorialService, memberships, intellectualProperty } from '@/data/serviceData';
+import { professionalIntro, professionalContributions, examinerRoles, editorialService, memberships, intellectualProperty } from '@/data/serviceData';
 import { Star } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RecordList, { RecordSectionHeading } from '@/components/RecordList';
@@ -54,10 +54,28 @@ export default function ProfessionalServicePage() {
 
 
         <RecordSectionHeading>External & Internal Examiner</RecordSectionHeading>
-        <RecordList items={externalExaminer.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
-
-        <RecordSectionHeading>Thesis Examination</RecordSectionHeading>
-        <RecordList items={thesisExamination.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+          {examinerRoles.map((role) => (
+            <div key={role.id} className="rounded-lg p-5" style={{ backgroundColor: '#ffffff' }}>
+              <h3 className="text-sm font-semibold"
+                style={{ fontFamily: 'var(--font-lora)', color: '#12355B' }}>
+                {role.title}
+              </h3>
+              <p className="text-xs mt-1 mb-3"
+                style={{ fontFamily: 'var(--font-lora)', color: '#1a7266' }}>
+                {role.summary}
+              </p>
+              <ul className="list-disc pl-5 space-y-1.5">
+                {role.duties.map((duty) => (
+                  <li key={duty} className="text-xs leading-relaxed"
+                    style={{ fontFamily: 'var(--font-lora)', color: '#1b2a38' }}>
+                    {duty}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
 
         <RecordSectionHeading>Peer Review</RecordSectionHeading>
         <RecordList items={editorialService.map((r) => ({ key: `${r.period}-${r.title}`, ...r }))} />

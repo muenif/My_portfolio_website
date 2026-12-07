@@ -138,21 +138,32 @@ export const curriculumProjects = [
 ];
 
 // Professional Service
-export const externalExaminer = [
-  { period: 'Oct 2026 – Present', title: "Murang'a University of Technology, Kenya", subtitle: 'Department of Information Technology, School of Computing and Information Technology' },
-  { period: 'Jun 2026 – Present', title: 'Jaramogi Oginga Odinga University of Science and Technology, Kenya', subtitle: 'School of Informatics and Innovation Science' },
-  { period: 'Jun 2026 – Present', title: 'United States International University – Africa (USIU-Africa), Kenya', subtitle: 'School of Science and Technology: PhD in Information Systems and Technology' },
-  { period: 'Mar 2024 – Present', title: 'Mount Kenya University, Kenya', subtitle: 'Directorate of Graduate Studies: thesis external examiner' },
-  { period: 'Jul 2021 – Present', title: 'University of Embu, Kenya', subtitle: 'Board of Postgraduate Studies: thesis internal examiner' },
-];
-
-export const thesisExamination = [
-  { period: '2026', title: 'A Multimodal Discourse Analysis of Ecological Narratives of Forests in Kenyan Daily Newspapers', subtitle: 'PhD in Linguistics, University of Embu' },
-  { period: '2026', title: 'A Lightweight Proof of Stake Compliance Enforcement Model for Data Privacy Preservation in Telemedicine Systems', subtitle: "PhD in Information Technology, Murang'a University of Technology" },
-  { period: '2026', title: 'A Hybrid Convolutional Neural Network-Vision Transformer Deep Learning Model for Sugarcane Leaf Diseases Classification', subtitle: 'MSc. Computer Science, Chuka University' },
-  { period: '2026', title: 'Adaptive Token Rate Adjustment in the Leaky Bucket Algorithm for Improved Software Defined Networks', subtitle: 'MSc. Computer Science, Chuka University' },
-  { period: '2026', title: 'Image-Based Deep Learning Model for Bias Detection and Mitigation in Agricultural Pest and Disease Prediction', subtitle: 'MSc. Computer Science, Chuka University' },
-  { period: '2024', title: 'Enhanced Goals, Operators, Methods, and Selections (GOMS) Model for Evaluating Multimedia Content in Teaching and Learning', subtitle: 'MSc. Information Technology, Mount Kenya University' },
+// Examiner roles: describe what the work involves only. Do not list the
+// institutions, candidates or thesis titles (confidential).
+export const examinerRoles = [
+  {
+    id: 'external',
+    title: 'External Examiner',
+    summary: 'Masters and PhD theses submitted to other universities.',
+    duties: [
+      'Independently assessing theses against the awarding university\'s postgraduate standards.',
+      'Evaluating originality, research methodology, analysis, and contribution to knowledge.',
+      'Preparing a written report recommending whether a thesis should be accepted, revised, or resubmitted.',
+      'Taking part in oral defences, questioning candidates on their research and findings.',
+      'Confirming that required corrections have been made before the degree is awarded.',
+    ],
+  },
+  {
+    id: 'internal',
+    title: 'Internal Examiner',
+    summary: 'Postgraduate theses within my own university.',
+    duties: [
+      'Examining Masters and PhD theses before and alongside external examination.',
+      'Checking that theses meet the university\'s academic, formatting, and research ethics requirements.',
+      'Providing written feedback and recommendations to the Board of Postgraduate Studies.',
+      'Serving on oral defence panels and verifying candidates\' corrections.',
+    ],
+  },
 ];
 
 export const editorialService = [
