@@ -181,7 +181,7 @@ export const intellectualProperty = [
   {
     period: 'Nov 2026',
     title: 'Copyright registration: "Stamind" (mental health app software and documentation)',
-    subtitle: 'Kenya Copyright Board (KECOBO) · Registration No. RZ107363 · Registered to Faith Musyoka and Philemon Kipngetich',
+    subtitle: 'The app is protected by copyright in Kenya, registered with the Kenya Copyright Board (KECOBO).',
   },
 ];
 
