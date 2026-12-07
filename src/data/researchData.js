@@ -359,12 +359,4 @@ export const ongoingProjects = [
     description:
       'Designed and launched practical training on responsible AI use, data privacy, digital rights, bias awareness, and the safe use of AI tools, delivered through workshops and outreach with young people and education institutions.',
   },
-  {
-    id: 5,
-    title: 'AI for Climate-Smart Cowpea Production Initiative',
-    role: 'Project Lead',
-    year: '2026 – Present',
-    description:
-      'An independent initiative to improve climate-smart cowpea production through field demonstrations, agronomic data collection, and digital technologies. It documents crop performance, pest and disease occurrence, and production practices to inform future AI-driven decision support for smallholder farmers.',
-  },
 ];
