@@ -108,6 +108,7 @@ export const leadershipRoles = [
 ];
 
 export const committeeRoles = [
+  { period: '2026 – Present', title: 'Co-Chair, Subcommittee for Developing Guidelines for Donated Assets' },
   { period: 'Apr 2026 – Present', title: 'Chair, Committee on Development of Artificial Intelligence Guidelines' },
   { period: 'Jul 2026 – Present', title: 'Member, Joint Implementation Committee for the MoU between the University of Embu and the National Crime Research Centre (NCRC)' },
   { period: 'Apr 2026 – Present', title: 'Member, Professional and Short Courses Implementation Committee' },

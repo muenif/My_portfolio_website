@@ -346,7 +346,7 @@ export const ongoingProjects = [
   {
     id: 3,
     title: 'Stamind: AI-Powered Mental Health Platform for University Students',
-    role: 'Co-Developer & Copyright Holder',
+    role: 'Founder & Co-Developer',
     year: '2023 – Present',
     description:
       'An AI-enabled mobile application designed for the local context to support early detection and intervention. Stamind integrates a depression screening tool, an AI chatbot for mental health support and suicide prevention, a digital resource repository, and secure real-time communication with support services. Registered with the Kenya Copyright Board (KECOBO) in November 2026.',
